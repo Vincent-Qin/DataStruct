@@ -3,6 +3,7 @@
 
 int main() {
 	LNode* Link;
+	Link = nullptr;
 
 	InitSingleLink(Link);
 }
