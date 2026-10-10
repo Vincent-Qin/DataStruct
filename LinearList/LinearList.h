@@ -133,7 +133,7 @@ void MergeSqLink(LNode*& LA, LNode*& LB, LNode*& LC);
 // ´æ´¢½á¹¹
 struct CLNode {
 	int data;
-	LNode* next;
+	CLNode* next;
 
 	CLNode() :data(0), next(nullptr) {}
 };

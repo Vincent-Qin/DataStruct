@@ -2,7 +2,7 @@
 
 // 顺序表的合并，合并后LA和LB可以复用，LC是全新的顺序表
 void MergeSqList(const SqList& LA, const SqList& LB, SqList& LC) {
-	delete LC.elem;								//若LC.elem原来已有空间，先释放
+	delete[] LC.elem;							//若LC.elem原来已有空间，先释放
 	LC.elem = nullptr;
 
 	LC.length = LA.length + LB.length;
