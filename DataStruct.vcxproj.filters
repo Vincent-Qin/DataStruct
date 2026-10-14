@@ -36,12 +36,24 @@
     <ClCompile Include="StacksAndQueues\SqStack.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="StacksAndQueues\LinkStack.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="StacksAndQueues\SqQueue.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="StacksAndQueues\LinkQueue.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="LinearList\LinearList.h">
       <Filter>头文件</Filter>
     </ClInclude>
     <ClInclude Include="ReturnValue.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="StacksAndQueues\StacksAndQueues.h">
       <Filter>头文件</Filter>
     </ClInclude>
   </ItemGroup>
