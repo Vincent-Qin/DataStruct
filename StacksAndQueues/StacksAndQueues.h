@@ -78,3 +78,30 @@ void OutSqQueue(SqQueue& SqQ, int& e);
 
 // 获取队头元素
 int GetHeadElem(SqQueue SqQ);
+
+
+
+/*********** 链队 **********/
+
+// 存储结构
+struct LinkQueueNode {
+	int data;
+	LinkQueueNode* next;
+};
+
+struct LinkQueue {
+	LinkQueueNode* front;	//队头指针
+	LinkQueueNode* rear;	//队尾指针
+};
+
+// 链队的初始化
+void InitLinkQueue(LinkQueue*& LinkQue);
+
+// 入队：将元素e插入到队尾
+void EnterLinkQueue(LinkQueue*& LinkQue, int e);
+
+// 出队：用e接受队头元素，然后删除
+void OutLinkQueue(LinkQueue*& LinkQue, int& e);
+
+// 取队头元素：返回队头元素的值，不修改队头指针
+int GetLinkQueueHeadValue(LinkQueue* LinkQue);
