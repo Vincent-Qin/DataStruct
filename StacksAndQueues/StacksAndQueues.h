@@ -18,6 +18,9 @@ struct SqStack {
 // 顺序栈的初始化
 void InitSqStack(SqStack& SqS);
 
+// 判断栈是否为空
+bool SqStackIsEmpty(SqStack SqS);
+
 // 入栈：插入元素e为新的栈顶元素
 void PushSqStack(SqStack& SqS, int e);
 
@@ -40,7 +43,10 @@ struct LinkStack {
 };
 
 // 链栈的初始化
-void InitlinkStack(LinkStack*& StackNode);
+void InitLinkStack(LinkStack*& StackNode);
+
+// 判断栈是否为空
+bool LinkStackIsEmpty(LinkStack* StackNode);
 
 // 入栈：插入元素e为新的栈顶元素
 void PushLinkStack(LinkStack*& StackNode, int e);
@@ -105,3 +111,17 @@ void OutLinkQueue(LinkQueue*& LinkQue, int& e);
 
 // 取队头元素：返回队头元素的值，不修改队头指针
 int GetLinkQueueHeadValue(LinkQueue* LinkQue);
+
+
+
+/*********** 数制转换 **********/
+
+/* = = = = = = = = = = = = = =
+ * 示例为十进制转换为八进制
+ * = = = = = = = = = = = = = */
+
+// 顺序栈实现
+void NumberConversion_Sq(int Number);
+
+// 链栈实现
+void NumberConversion_Link(int Number);
