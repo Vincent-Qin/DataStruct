@@ -1,7 +1,7 @@
 #include "StacksAndQueues.h"
 
 // Á´Õ»µÄ³õÊ¼»¯
-void InitlinkStack(LinkStack*& StackNode) {
+void InitLinkStack(LinkStack*& StackNode) {
 	StackNode = nullptr;
 }
 
