@@ -5,6 +5,14 @@ void InitlinkStack(LinkStack*& StackNode) {
 	StackNode = nullptr;
 }
 
+// 判断链栈是否为空
+bool LinkStackIsEmpty(LinkStack* StackNode) {
+	if (StackNode == nullptr) {
+		return true;
+	}
+	return false;
+}
+
 // 入栈：在栈顶插入元素e
 void PushLinkStack(LinkStack*& StackNode, int e) {
 	LinkStack* p = new LinkStack;	//生成新结点
@@ -12,16 +20,11 @@ void PushLinkStack(LinkStack*& StackNode, int e) {
 
 	p->next = StackNode;			//将新结点插入栈顶
 	StackNode = p;					//将新插入的结点置为栈顶指针
-
-	std::cout << "元素" << e << "已入栈！" << std::endl;
 }
 
 // 出栈：删除栈顶元素，用e接收
 void PopLinkStack(LinkStack*& StackNode, int& e) {
-	if (StackNode == nullptr) {
-		std::cout << "栈为空，出栈失败！" << std::endl;
-		return;
-	}
+	LinkStackIsEmpty(StackNode);
 
 	e = StackNode->data;			//将栈顶元素赋给e
 
@@ -31,16 +34,12 @@ void PopLinkStack(LinkStack*& StackNode, int& e) {
 
 	delete temp;					//释放原栈顶指针的空间
 	temp = nullptr;
-
-	std::cout << "元素" << e << "已出栈！" << std::endl;
 }
 
 // 取栈顶元素：返回栈顶元素，不修改栈顶指针
 int GetLinkStackTop(LinkStack* StackNode) {
 	if (StackNode == nullptr) {
-		std::cout << "栈为空，取栈顶元素失败！" << std::endl;
 		return ERROR;
 	}
-
 	return StackNode->data;
 }
