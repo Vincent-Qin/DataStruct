@@ -31,6 +31,7 @@
     <ClCompile Include="LinearList\SqList.cpp" />
     <ClCompile Include="StacksAndQueues\LinkQueue.cpp" />
     <ClCompile Include="StacksAndQueues\LinkStack.cpp" />
+    <ClCompile Include="StacksAndQueues\NumberConversion.cpp" />
     <ClCompile Include="StacksAndQueues\SqQueue.cpp" />
     <ClCompile Include="StacksAndQueues\SqStack.cpp" />
     <ClCompile Include="test01.cpp" />
