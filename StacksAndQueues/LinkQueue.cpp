@@ -4,8 +4,6 @@
 void InitLinkQueue(LinkQueue*& LinkQue) {
 	LinkQue->front = LinkQue->rear = new LinkQueueNode;	//生成新的节点作为头节点，队头和队尾指针指向该结点
 	LinkQue->front->next = nullptr;					//将头节点的指针域置空
-
-	std::cout << "初始化成功！" << std::endl;
 }
 
 // 入队：将元素e插入到队尾
@@ -17,14 +15,11 @@ void EnterLinkQueue(LinkQueue*& LinkQue, int e) {
 
 	LinkQue->rear->next = p;	//将新结点插入到队尾
 	LinkQue->rear = p;			//将队尾指针更新为p
-
-	std::cout << "元素" << e << "已入队！" << std::endl;
 }
 
 // 出队：用e接受队头元素，然后删除
 void OutLinkQueue(LinkQueue*& LinkQue, int& e) {
 	if (LinkQue->front == LinkQue->rear) {
-		std::cout << "队列为空！" << std::endl;
 		return;
 	}
 
@@ -38,15 +33,12 @@ void OutLinkQueue(LinkQueue*& LinkQue, int& e) {
 
 	delete temp;		//释放原队头元素的空间
 	temp = nullptr;
-
-	std::cout << "元素" << e << "已出队！" << std::endl;
 }
 
 // 取队头元素：返回队头元素的值，不修改队头指针
 int GetLinkQueueHeadValue(LinkQueue* LinkQue) {
 	if (LinkQue->front == LinkQue->rear) {
-		std::cout << "队列为空！" << std::endl;
-		return;
+		return 0;
 	}
 
 	return LinkQue->front->next->data;

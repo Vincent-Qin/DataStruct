@@ -125,3 +125,4 @@ void NumberConversion_Sq(int Number);
 
 // ¡¥’ª µœ÷
 void NumberConversion_Link(int Number);
+
